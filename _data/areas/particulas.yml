@@ -29,7 +29,7 @@ image:
   source: "https://fisica.tecnico.ulisboa.pt/pt/fisica-de-particulas/"
 
 guide:
-  name: ""          # A DEFINIR — falta indicar o/a docente responsável
+  name: "Prof. João Paulo Silva"
   email: ""
   page: ""
 
@@ -41,6 +41,8 @@ links:
     url: "http://cftp.tecnico.ulisboa.pt"
   - label: { pt: "LIP — Laboratório de Instrumentação e Física Experimental de Partículas", en: "LIP — Laboratory for Instrumentation and Experimental Particle Physics" }
     url: "https://www.lip.pt"
+  - label: { pt: "CeFEMA — Centro de Física e Engenharia de Materiais Avançados", en: "CeFEMA — Center of Physics and Engineering of Advanced Materials" }
+    url: "https://cefema.tecnico.ulisboa.pt"
   - label: { pt: "Área científica no Departamento de Física", en: "Scientific area at the Physics Department" }
     url:
       pt: "https://fisica.tecnico.ulisboa.pt/pt/fisica-de-particulas/"
