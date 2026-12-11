@@ -18,7 +18,7 @@ short: { pt: "Plasmas, Lasers e Fusão", en: "Plasmas, Lasers & Fusion" }
 track_name: { pt: "Percurso em Lasers, Plasmas e Fusão Nuclear", en: "Track in Lasers, Plasmas and Nuclear Fusion" }
 
 summary:
-  pt: "Fusão nuclear, plasmas de baixa temperatura, aceleradores a plasma, óptica avançada, física computacional e plasmas do espaço."
+  pt: "Fusão nuclear, plasmas de baixa temperatura, aceleradores a plasma, óptica avançada, física computacional e plasmas astrofísicos e espaciais."
   en: "Nuclear fusion, low-temperature plasmas, plasma accelerators, advanced optics, computational physics and space and astrophysical plasmas."
 
 # Imagem da área (ficheiro em assets/img/areas/). Se o ficheiro não existir, não aparece.
